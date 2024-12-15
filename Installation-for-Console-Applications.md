@@ -10,7 +10,7 @@ Below are the installation steps for console applications
   ```json
   {
     "ErcasPay" : {
-        "BaseUrl" : "https://api.merchant.staging.ercaspay.com/api/v1",
+        "BaseUrl" : "ErcasPay Base URL",
         "Authorization" : "Replace with your API key"
     }
 }
