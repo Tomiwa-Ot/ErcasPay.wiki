@@ -1,4 +1,4 @@
-Below are the instalation steps for web based projects in .Net Core (Razor, Blzaor, MVC, Web API)
+Below are the installation steps for web based projects in .Net Core (Razor, Blzaor, MVC, Web API)
 
 - Install ErcasPay nuget package 
   ```c#
