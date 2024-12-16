@@ -10,7 +10,7 @@ Below are the installation steps for web based projects in .Net Core (Razor, Blz
   var builder = WebApplication.CreateBuilder(args);
   builder.AddErcasPay();
   ```
-- Add base url and authorization key to appseetings file
+- Add base url and authorization key to appsettings file
   ```json
   {
    "ErcasPay" : {
