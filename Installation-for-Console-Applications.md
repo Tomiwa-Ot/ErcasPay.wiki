@@ -1,7 +1,7 @@
 Below are the installation steps for console applications
 - Install ErcasPay and dependency injection support packages
   ```c#
-  dotnet add package ErcasPay.12.16.24.001 --version 1.0.0
+  dotnet add package ErcasPay.12.16.24.002 --version 1.0.0
   dotnet add package Microsoft.Extensions.Configuration
   dotnet add package Microsoft.Extensions.Configuration.Json
   dotnet add package Microsoft.Extensions.DependencyInjection
